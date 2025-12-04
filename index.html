@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monbouquet - Avis Clients</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        }
+
+        body {
+            background-color: #f7f7f7;
+        }
+
+        .nav-bar {
+            background-color: rgb(24, 34, 44);
+            padding: 15px 0;
+            width: 100%;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .nav-content {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .search-input {
+            flex: 1;
+            padding: 8px 16px;
+            border-radius: 8px;
+            border: none;
+        }
+
+        .nav-link {
+            color: white;
+            text-decoration: none;
+        }
+
+        .btn-business {
+            background: rgb(115, 149, 255);
+            color: white;
+            padding: 8px 16px;
+            border-radius: 8px;
+            border: none;
+            cursor: pointer;
+        }
+
+        .main-content {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 30px;
+            margin-top: 20px;
+        }
+
+        .company-header {
+            display: flex;
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+
+        .company-logo {
+            width: 150px;
+            height: 150px;
+            object-fit: contain;
+        }
+
+        .verified-badge {
+            background: #e6f7f2;
+            color: #00b67a;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 12px;
+            text-transform: uppercase;
+        }
+
+        .write-review {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+        }
+
+        .avatar {
+            width: 40px;
+            height: 40px;
+            background: #f4f4f4;
+            border-radius: 50%;
+            margin-right: 15px;
+        }
+
+        .stats-box {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        .rating-bar {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+
+        .bar-container {
+            flex: 1;
+            height: 8px;
+            background: #f4f4f4;
+            border-radius: 4px;
+            margin: 0 10px;
+        }
+
+        .bar-fill {
+            height: 100%;
+            background: black;
+            border-radius: 4px;
+        }
+
+        .website-link {
+            display: block;
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            text-decoration: none;
+            color: #2b6ab2;
+            margin-bottom: 20px;
+        }
+
+        .about-box {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        .footer {
+            background: rgb(24, 34, 44);
+            color: white;
+            padding: 40px 0;
+            margin-top: 40px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+        }
+
+        .footer-link {
+            color: white;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .review-card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+
+        .review-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .pagination {
+            display: flex;
+            justify-content: center;
+            gap: 5px;
+            margin-top: 30px;
+        }
+
+        .page-button {
+            padding: 8px 16px;
+            border: 1px solid #e6e6e6;
+            background: white;
+            border-radius: 4px;
+            color: #595959;
+            cursor: pointer;
+        }
+
+        .page-button.active {
+            border-color: #00b67a;
+            background: #00b67a;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <nav class="nav-bar">
+        <div class="container nav-content">
+            <img src="https://consumer-static.trustpilot.com/brand-assets/1.0.0/logo-white.svg" alt="Trustpilot" style="height: 24px;">
+            <input type="text" class="search-input" placeholder="Rechercher une entreprise ou une catégorie...">
+            <a href="#" class="nav-link">Catégories</a>
+            <a href="#" class="nav-link">Blog</a>
+            <a href="#" class="nav-link">Connexion</a>
+            <button class="btn-business">Pour les entreprises</button>
+        </div>
+    </nav>
+
+    <div class="container main-content">
+        <div>
+            <div class="company-header">
+                <img src="VOTRE-LOGO.png" alt="Monbouquet" class="company-logo">
+                <div>
+                    <h1 style="font-size: 32px; margin-bottom: 10px;">Monbouquet</h1>
+                    <p style="color: #595959;">Avis 3167 • Excellent</p>
+                    <div style="margin: 10px 0;">
+                        <img src="https://consumer-static.trustpilot.com/brand-assets/1.0.0/stars-5.svg" alt="5 étoiles" style="height: 24px;">
+                        <span>4.7</span>
+                    </div>
+                    <span class="verified-badge">✓ ENTREPRISE VÉRIFIÉE</span>
+                </div>
+            </div>
+
+            <div class="write-review">
+                <div class="avatar"></div>
+                <span>Écrire un avis</span>
+                <div style="margin-left: auto; color: #ddd;">★★★★★</div>
+            </div>
+
+            <div class="stats-box">
+                <h2 style="margin-bottom: 15px;">Avis ★ 4.9</h2>
+                <p style="margin-bottom: 20px;">Total : 3167</p>
+                
+                <div style="margin-bottom: 20px;">
+                    <div class="rating-bar">
+                        <input type="checkbox">
+                        <span style="width: 70px;">5 étoiles</span>
+                        <div class="bar-container">
+                            <div class="bar-fill" style="width: 91%;"></div>
+                        </div>
+                        <span>91%</span>
+                    </div>
+                    <div class="rating-bar">
+                        <input type="checkbox">
+                        <span style="width: 70px;">4 étoiles</span>
+                        <div class="bar-container">
+                            <div class="bar-fill" style="width: 9%;"></div>
+                        </div>
+                        <span>9%</span>
+                    </div>
+                    <div class="rating-bar">
+                        <input type="checkbox">
+                        <span style="width: 70px;">3 étoiles</span>
+                        <div class="bar-container">
+                            <div class="bar-fill" style="width: 0%;"></div>
+                        </div>
+                        <span>0%</span>
+                    </div>
+                    <div class="rating-bar">
+                        <input type="checkbox">
+                        <span style="width: 70px;">2 étoiles</span>
+                        <div class="bar-container">
+                            <div class="bar-fill" style="width: 0%;"></div>
+                        </div>
+                        <span>0%</span>
+                    </div>
+                    <div class="rating-bar">
+                        <input type="checkbox">
+                        <span style="width: 70px;">1 étoile</span>
+                        <div class="bar-container">
+                            <div class="bar-fill" style="width: 0%;"></div>
+                        </div>
+                        <span>0%</span>
+                    </div>
+                </div>
+
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <button style="border: 1px solid #e6e6e6; background: white; padding: 8px 16px; border-radius: 4px; color: #595959;">Filter ↓</button>
+                    <div style="display: flex; align-items: center; gap: 8px; color: #595959;">
+                        <span>Trier par :</span>
+                        <select style="border: none; background: none; color: #2b6ab2;">
+                            <option>Les plus pertinents</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section commentaires -->
+            <div style="margin-top: 20px;">
+                <!-- Commentaire 1 -->
+                <div class="review-card">
+                    <div class="review-header">
+                        <div style="width: 40px; height: 40px; background: rgb(0, 182, 122); border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; margin-right: 15px;">JE</div>
+                        <div>
+                            <h3 style="margin-bottom: 5px;">Jeremy</h3>
+                            <div style="display: flex; align-items: center;">
+                                <span style="color: #595959; font-size: 14px; margin-right: 10px;">10 avis</span>
+                                <img src="https://cdn.trustpilot.net/brand-assets/4.1.0/stars-5.svg" alt="5 étoiles" style="height: 20px;">
+                            </div>
+                        </div>
+                        <span style="margin-left: auto; color: #595959; font-size: 14px;">Il y a 2 jours</span>
+                    </div>
+                    <p style="margin-bottom: 15px;">Très satisfait de ma commande ! Service client au top et livraison rapide.</p>
+                    <div style="display: flex; gap: 15px; color: #595959; font-size: 14px;">
+                        <button style="border: none; background: none; color: #595959; cursor: pointer;">Utile</button>
+                        <button style="border: none; background: none; color: #595959; cursor: pointer;">Partager</button>
+                    </div>
+                </div>
+
+                <!-- Commentaire 2 -->
+                <div class="review-card">
+                    <div class="review-header">
+                        <div style="width: 40px; height: 40px; background: #e6f7f2; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #00b67a; margin-right: 15px;">JC</div>
+                        <div>
+                            <h3 style="margin-bottom: 5px;">Julien Chèze</h3>
+                            <div style="display: flex; align-items: center;">
+                                <span style="color: #595959; font-size: 14px; margin-right: 10px;">1 avis</span>
+                                <img src="https://cdn.trustpilot.net/brand-assets/4.1.0/stars-5.svg" alt="5 étoiles" style="height: 20px;">
+                            </div>
+                        </div>
+                        <span style="margin-left: auto; color: #595959; font-size: 14px;">Avant-hier</span>
+                    </div>
+                    <p style="margin-bottom: 15px;">Beaucoup de choix, commande traitée rapidement, suivis info précis lors des problèmes d'expédition.</p>
+                    <div style="display: flex; gap: 15px; color: #595959; font-size: 14px;">
+                        <button style="border: none; background: none; color: #595959; cursor: pointer;">Utile</button>
+                        <button style="border: none; background: none; color: #595959; cursor: pointer;">Partager</button>
+                    </div>
+                </div>
+
+                <!-- Commentaire 3 -->
+                <div class="review-card">
+                    <div class="review-header">
+                        <div style="width: 40px; height: 40px; background: #ffefd7; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #ffb33e; margin-right: 15px;">AM</div>
+                        <div>
+                            <h3 style="margin-bottom: 5px;">Amélie</h3>
+                            <div style="display: flex; align-items: center;">
+                                <span style="color: #595959; font-size: 14px; margin-right: 10px;">1 avis</span>
+                                <img src="https://cdn.trustpilot.net/brand-assets/4.1.0/stars-4.svg" alt="4 étoiles" style="height: 20px;">
+                            </div>
+                        </div>
+                        <span style="margin-left: auto; color: #595959; font-size: 14px;">Avant-hier</span>
+                    </div>
+                    <p style="margin-bottom: 15px;">Livraison super rapide. Mais le livreur n'a pas sonné et a laissé le colis devant chez moi.</p>
+                    <div style="display: flex; gap: 15px; color: #595959; font-size: 14px;">
+                        <button style="border: none; background: none; color: #595959; cursor: pointer;">Utile</button>
+                        <button style="border: none; background: none; color: #595959; cursor: pointer;">Partager</button>
+                    </div>
+                </div>
+
+                <!-- Pagination -->
+                <div class="pagination">
+                    <button class="page-button">Précédent</button>
+                    <button class="page-button active">1</button>
+                    <button class="page-button">2</button>
+                    <button class="page-button">3</button>
+                    <button class="page-button">68</button>
+                    <button class="page-button">Page suivante</button>
+                </div>
+            </div>
+        </div>
+
+        <div>
+            <a href="#" class="website-link">
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <div>
+                        <span>🌐 monbouquet.shop</span>
+                        <span style="display: block; color: #666; font-size: 14px;">Visitez ce site web</span>
+                    </div>
+                    <span>→</span>
+                </div>
+            </a>
+
+            <div class="about-box">
+                <h2 style="margin-bottom: 15px;">À propos de Monbouquet</h2>
+                <p style="color: #666;">Information écrite par l'entreprise</p>
+                <p style="margin-top: 15px;">📍 Paris, France</p>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div>
+                <h3 style="margin-bottom: 20px;">À propos</h3>
+                <a href="#" class="footer-link">À propos de nous</a>
+                <a href="#" class="footer-link">Blog</a>
+                <a href="#" class="footer-link">Carrières</a>
+            </div>
+            <div>
+                <h3 style="margin-bottom: 20px;">Communauté</h3>
+                <a href="#" class="footer-link">Avis de confiance</a>
+                <a href="#" class="footer-link">Centre d'aide</a>
+            </div>
+            <div>
+                <h3 style="margin-bottom: 20px;">Entreprises</h3>
+                <a href="#" class="footer-link">Produits</a>
+                <a href="#" class="footer-link">Plans & Prix</a>
+            </div>
+            <div>
+                <h3 style="margin-bottom: 20px;">Choix de pays</h3>
+                <select style="background: transparent; color: white; border: 1px solid white; padding: 8px; width: 100%;">
+                    <option>France</option>
+                </select>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
